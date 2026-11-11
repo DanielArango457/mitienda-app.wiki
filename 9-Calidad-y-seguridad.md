@@ -32,7 +32,7 @@ El primer análisis encontró **7 problemas** (ninguno crítico). Todos se corri
 
 ### Pendientes conocidos
 
-- **Riesgos de dependencias:** SonarQube Cloud reporta 11 en la API y 38 en la app (librerías con vulnerabilidades conocidas). Actualizarlas sin pruebas automáticas puede romper la app, por eso se dejó como mejora futura (ver [Roadmap](7-Roadmap) y [Riesgos](5-Riesgos-y-mitigaciones), R9).
+- **Riesgos de dependencias:** SonarQube Cloud reporta 11 en la API y 39 en la app (librerías con vulnerabilidades conocidas). Actualizarlas sin pruebas automáticas puede romper la app, por eso se dejó como mejora futura (ver [Roadmap](7-Roadmap) y [Riesgos](5-Riesgos-y-mitigaciones), R9).
 - **Cobertura de pruebas:** aún no hay pruebas automáticas; la cobertura aparece vacía.
 
 ## Medidas de seguridad implementadas
